@@ -9,7 +9,7 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; $ uname -r 
 ***
-**2. [CUDA官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本及其补丁；**  
+**2. [CUDA官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本及其补丁并安装；**  
 
 &emsp;&emsp; Ubuntu 推荐使用 runfile(local)  
 
@@ -19,6 +19,6 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run  //补丁安装  
 
-
+&emsp;&emsp; 检查安装是否成功 $ nvcc -V //注意V大写
 
 
