@@ -5,9 +5,9 @@ Welcome to the pytorch_learning wiki!
 ***
 &emsp;&emsp; $ uname -m && cat /etc/*release  
 
-&emsp&emsp $ gcc --version  
+&emsp;&emsp; $ gcc --version  
 
-&emsp&emsp $ uname -r 
+&emsp;&emsp; $ uname -r 
 ***
 2. [官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本；  
 
