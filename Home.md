@@ -3,11 +3,11 @@ Welcome to the pytorch_learning wiki!
 ## CUDA
 1. 首先通过按照[说明](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)找到需要安装对应版本；  
 ***
-  $ uname -m && cat /etc/*release  
+&emsp&emsp $ uname -m && cat /etc/*release  
 
-  $ gcc --version  
+&emsp&emsp $ gcc --version  
 
-  $ uname -r 
+&emsp&emsp $ uname -r 
 ***
 2. [官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本；  
 
