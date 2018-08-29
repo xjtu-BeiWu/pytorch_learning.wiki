@@ -9,8 +9,8 @@ Welcome to the pytorch_learning wiki!
 
   $ uname -r 
 ***
- 
-
 2. [官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本；
-Ubuntu 推荐使用runfile(local)
+Ubuntu 推荐使用 runfile(local)
+
+
 
