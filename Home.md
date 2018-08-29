@@ -15,7 +15,7 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; 安装过程中注意（例如）：
 ***
-&emsp;&emsp; sudo sh cuda_9.2.148_396.37_linux.run  该过程中不要使用自带驱动，重新从[NVIDIA网站](https://www.geforce.cn/drivers/results/137427)下载驱动安装并在cuda安装过程中驱动选择n;   
+&emsp;&emsp; $ sudo sh cuda_9.2.148_396.37_linux.run  该过程中不要使用自带驱动，重新从[NVIDIA网站](https://www.geforce.cn/drivers/results/137427)下载驱动安装并在cuda安装过程中驱动选择n;   
 
 &emsp;&emsp; 
 
