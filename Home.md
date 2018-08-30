@@ -17,12 +17,14 @@ Welcome to the pytorch_learning wiki!
 ***
 &emsp;&emsp; $ sudo sh cuda_9.2.148_396.37_linux.run  //该过程中不要使用自带驱动，重新从[NVIDIA网站](https://www.geforce.cn/drivers/results/137427)下载驱动安装并在cuda安装过程中驱动选择n  
 
-&emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run  //补丁安装  
+&emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run     //补丁安装  
 
-&emsp;&emsp; 检查安装是否成功 $ nvcc -V //注意V大写
+&emsp;&emsp; 检查安装是否成功 $ nvcc -V              //注意V大写
 
 &emsp;&emsp; 编译Samples例子
 
 &emsp;&emsp; &emsp;&emsp; 进入sample安装目录，输入make（等待10分钟左右）；
 
-&emsp;&emsp; &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；运行deviceQuery程序，sudo ./deviceQuery 
+&emsp;&emsp; &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；
+
+&emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery      // 运行deviceQuery程序
