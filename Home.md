@@ -3,11 +3,11 @@ Welcome to the pytorch_learning wiki!
 ## CUDA
 **1. 首先通过按照[说明](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)找到需要安装对应版本；**  
 ***
-&emsp;&emsp; $ uname -m && cat /etc/*release  
+&emsp;&emsp;*  $ uname -m && cat /etc/*release  
 
-&emsp;&emsp; $ gcc --version  
+&emsp;&emsp;*  $ gcc --version  
 
-&emsp;&emsp; $ uname -r 
+&emsp;&emsp;*  $ uname -r 
 ***
 **2. [CUDA官网](https://developer.nvidia.com/cuda-downloads)下载对应的CUDA版本及其补丁并安装；**  
 
@@ -15,17 +15,17 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; 安装过程中注意（例如）：
 ***
-&emsp;&emsp; $ sudo sh cuda_9.2.148_396.37_linux.run  //该过程中不要使用自带驱动，重新从[NVIDIA网站](https://www.geforce.cn/drivers/results/137427)下载驱动安装并在cuda安装过程中驱动选择n  
+* &emsp;&emsp; $ sudo sh cuda_9.2.148_396.37_linux.run  //该过程中不要使用自带驱动，重新从[NVIDIA网站](https://www.geforce.cn/drivers/results/137427)下载驱动安装并在cuda安装过程中驱动选择n  
 
-&emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run  &emsp;&emsp; &emsp;&emsp; //补丁安装  
+&emsp;&emsp;*  $ sudo sh cuda_9.2.148.1_linux.run  &emsp;&emsp; &emsp;&emsp; //补丁安装  
 
-&emsp;&emsp; 检查安装是否成功 $ nvcc -V           &emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
+&emsp;&emsp;* 检查安装是否成功 $ nvcc -V           &emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
 
-&emsp;&emsp; 编译Samples例子
+&emsp;&emsp;*  编译Samples例子
 
-&emsp;&emsp; &emsp;&emsp; 进入sample安装目录，输入make（等待10分钟左右）；
+&emsp;&emsp;*  &emsp;&emsp; 进入sample安装目录，输入make（等待10分钟左右）；
 
-&emsp;&emsp; &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；
+&emsp;&emsp;*  &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；
 
 &emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行deviceQuery程序，显示结果为PASS表示通过测试；
 
