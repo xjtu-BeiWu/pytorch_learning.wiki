@@ -41,6 +41,6 @@ Welcome to the pytorch_learning wiki!
 
 **注意，如果之前没有配置环境变量的话，在这里要配置环境变量**
 
-* &emsp;&emsp; $ echo 'export PATH="~/anaconda3/bin:$PATH"' >> ~/.bashrc  &emsp;&emsp;&emsp;&emsp; //将anaconda的bin目录加入PATH，根据版本不同，也可能是~/anaconda2/bin
+* &emsp;&emsp; $ echo 'export PATH="~/anaconda3/bin:$PATH"' >> \~/.bashrc  &emsp;&emsp;&emsp;&emsp; //将anaconda的bin目录加入PATH，根据版本不同，也可能是~/anaconda2/bin
 
 * &emsp;&emsp; $ source ~/.bashrc  &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; //更新bashrc以立即生效
