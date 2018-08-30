@@ -27,4 +27,7 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；
 
-&emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行deviceQuery程序
+&emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行deviceQuery程序，显示结果为PASS表示通过测试；
+
+&emsp;&emsp; &emsp;&emsp; $ sudo ./bandwidthTest    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行bandwidthTest程序，显示结果为PASS表示通过测试。
+
