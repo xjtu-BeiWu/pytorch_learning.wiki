@@ -46,3 +46,18 @@ Welcome to the pytorch_learning wiki!
 * &emsp;&emsp; $ source ~/.bashrc  &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;&emsp;&emsp; //更新bashrc以立即生效
 
 **补充：卸载用rm -rf \~/anaconda3**
+***
+### torch和torchvision
+1. 到[pytorch官网](https://pytorch.org/)找对应版本，按照对应要求安装（例如：linux/conda/3.5/9.2）
+***
+* &emsp;&emsp; $ conda install pytorch torchvision cuda92 -c pytorch
+
+或者
+
+* &emsp;&emsp; 用清华TUNA镜像源，包含Anaconda仓库的镜像，将其加入conda的配置，配置如下，在终端分别输入以下两条命令：
+
+&emsp;&emsp;&emsp;&emsp; $ conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+
+&emsp;&emsp;&emsp;&emsp; $ conda config --set show_channel_urls yes
+
+* &emsp;&emsp; 同时需要在~/.condarc中把- defaults那行删除，这样每次安装新的软件包就会从TUNA镜像下载。然后再输入安装命令即可（conda install pytorch torchvision cuda80 -c soumith）。
