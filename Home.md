@@ -19,7 +19,7 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run  &emsp;&emsp; &emsp;&emsp; //补丁安装  
 
-&emsp;&emsp; 检查安装是否成功 $ nvcc -V        &emsp;&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
+&emsp;&emsp; 检查安装是否成功 $ nvcc -V           &emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
 
 &emsp;&emsp; 编译Samples例子
 
