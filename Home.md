@@ -67,3 +67,7 @@ Welcome to the pytorch_learning wiki!
 &emsp;&emsp;&emsp;&emsp; $ sudo chown -R 用户 anaconda3/
 
 &emsp;&emsp;&emsp;&emsp; $ sudo chgrp -R 用户 anaconda3/ &emsp;&emsp;&emsp;&emsp;//用户为自己用户名，我只用了第一条
+
+**然后再安装就可以了！**
+
+
