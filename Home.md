@@ -33,4 +33,4 @@ Welcome to the pytorch_learning wiki!
 ***
 ## Pytorch
 ### Anaconda
-**1. 到[国内清华镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
+**1. 到[国内清华镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)**
