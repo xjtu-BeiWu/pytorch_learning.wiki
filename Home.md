@@ -65,4 +65,5 @@ Welcome to the pytorch_learning wiki!
 **注意：如果anaconda采用的是sudo安装方式，则当前用户安装pytorch时会提示权限不够，因为anaconda文件夹及其子文件（夹）的所有者和组都是root。这时需要修改：**
 
 &emsp;&emsp;&emsp;&emsp; $ sudo chown -R 用户 anaconda3/
+
 &emsp;&emsp;&emsp;&emsp; $ sudo chgrp -R 用户 anaconda3/ &emsp;&emsp;&emsp;&emsp;//用户为自己用户名，我只用了第一条
