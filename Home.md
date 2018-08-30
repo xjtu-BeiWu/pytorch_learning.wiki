@@ -19,7 +19,7 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; $ sudo sh cuda_9.2.148.1_linux.run  &emsp;&emsp; &emsp;&emsp; //补丁安装  
 
-&emsp;&emsp; 检查安装是否成功 $ nvcc -V        &emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
+&emsp;&emsp; 检查安装是否成功 $ nvcc -V        &emsp;&emsp;&emsp; &emsp;&emsp; &emsp;&emsp; //注意V大写
 
 &emsp;&emsp; 编译Samples例子
 
@@ -27,4 +27,4 @@ Welcome to the pytorch_learning wiki!
 
 &emsp;&emsp; &emsp;&emsp; 可以在Samples里面找到bin/x86_64/linux/release/目录，并切换到该目录；
 
-&emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery    &emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行deviceQuery程序
+&emsp;&emsp; &emsp;&emsp; $ sudo ./deviceQuery    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行deviceQuery程序
