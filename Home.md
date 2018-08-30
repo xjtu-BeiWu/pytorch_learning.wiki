@@ -32,4 +32,5 @@ Welcome to the pytorch_learning wiki!
 &emsp;&emsp; &emsp;&emsp; $ sudo ./bandwidthTest    &emsp;&emsp;&emsp;&emsp;&emsp; &emsp;&emsp;// 运行bandwidthTest程序，显示结果为PASS表示通过测试。
 ***
 ## Pytorch
-
+### Anaconda
+**1. 到[国内清华镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
