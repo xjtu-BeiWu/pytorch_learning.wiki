@@ -33,4 +33,14 @@ Welcome to the pytorch_learning wiki!
 ***
 ## Pytorch
 ### Anaconda
-1. 到[国内清华镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)找对应版本下载；(或者到[官网](https://www.anaconda.com/download/))
+1. 到[国内清华镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)找对应版本下载；(或者到[官网](https://www.anaconda.com/download/))  
+
+2. 找到并进入下载安装包目录进行安装
+***
+* &emsp;&emsp; $ bash Anaconda<...>.sh; //我用的sudo bash Anaconda<...>.sh;
+
+**注意，如果之前没有配置环境变量的话，在这里要配置环境变量**
+
+* &emsp;&emsp; $ echo 'export PATH="~/anaconda3/bin:$PATH"' >> ~/.bashrc &emsp;&emsp;&emsp;&emsp; //将anaconda的bin目录加入PATH，根据版本不同，也可能是~/anaconda2/bin
+
+* &emsp;&emsp; $ source ~/.bashrc  &emsp;&emsp;&emsp;&emsp; //更新bashrc以立即生效
