@@ -2,11 +2,12 @@
 1. 我选择的是先在github直接新建仓库，直接在pycharm中克隆下来;
 
 ***
-* 在VCS菜单中，选择
+* 在VCS→Checkout from Version Control→Git，然后按流程走就行（在directory name框内
 
-* &emsp;&emsp; $ gcc --version  
+直接输入仓库名。点击clone，pycharm就自动下载仓库内容了）；
 
-* &emsp;&emsp; $ uname -r 
+* commit & push等操作：VCS→Git...
+
 ***
    
 
